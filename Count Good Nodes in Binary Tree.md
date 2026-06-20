@@ -65,6 +65,8 @@ class Solution:
 
             return count
 
+        if not root:
+            return 0
         return dfs(root, root.val)
 ```
 

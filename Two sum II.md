@@ -58,6 +58,7 @@ class Solution:
                 left += 1
             else:
                 right -= 1
+        return []
 ```
 
 ## 📈 Time and Space Complexity
