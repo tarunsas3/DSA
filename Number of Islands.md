@@ -85,6 +85,10 @@ class Solution:
 | 🕒 Time     | O(m * n)   |
 | 🗃️ Space    | O(m * n)   |
 
+## 🔗 Pattern Reference
+
+> This problem uses the **[Grid Traversal (BFS/DFS)](patterns/grid_traversal.md)** pattern — see the shared template for reusable BFS/DFS grid utilities.
+
 ## 📌 Summary
 
 - ✅ View the grid as a graph.

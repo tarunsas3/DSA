@@ -77,6 +77,11 @@ class Solution:
 | 🕒 Time     | O(n)   |
 | 🗃️ Space    | O(1)   |
 
+
+## 🔗 Pattern Reference
+
+> This problem uses the **[Fixed-Size Window with Frequency Counter](patterns/fixed_window_counter.md)** pattern — see the "Check Existence" variant.
+
 ## 📌 Summary
 
 - ✅ Fixed-size sliding window keeps character counts efficiently.

@@ -80,6 +80,11 @@ class Solution:
 
 Space: Fixed-size array for 26 uppercase letters
 
+
+## 🔗 Pattern Reference
+
+> This problem uses the **[Sliding Window (Variable Size)](patterns/sliding_window.md)** pattern — see the "At Most K Replacements" variant.
+
 ## 📌 Summary
 
 - ✅ Sliding window with greedy shrinking based on the most frequent char

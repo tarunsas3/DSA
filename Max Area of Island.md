@@ -78,9 +78,13 @@ class Solution:
 | 🕒 Time     | O(m * n)   |
 | 🗃️ Space    | O(m * n)   |
 
+## 🔗 Pattern Reference
+
+> This problem uses the **[Grid Traversal (BFS/DFS)](patterns/grid_traversal.md)** pattern — see the shared DFS template with area counting.
+
 ## 📌 Summary
 
 - ✅ DFS used to calculate area of each island.
 - 📈 Maintain running max while exploring islands.
 - 🧭 Only 4-directional connectivity is considered.
-🔁 Flood fill variation focused on area, not count.
+- 🔁 Flood fill variation focused on area, not count.

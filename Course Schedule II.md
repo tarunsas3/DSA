@@ -83,6 +83,11 @@ class Solution:
 - N = courses
 - E = prerequisites
 
+
+## 🔗 Pattern Reference
+
+> This problem uses the **[Topological Sort](patterns/topological_sort.md)** pattern — see Kahn's algorithm (BFS) template.
+
 ## 📌 Summary
 
 - ✅ Topological sorting gives valid course order.

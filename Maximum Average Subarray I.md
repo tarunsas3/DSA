@@ -62,6 +62,11 @@ class Solution:
 | 🕒 Time     | O(n)   |
 | 🗃️ Space    | O(1)   |
 
+
+## 🔗 Pattern Reference
+
+> This problem uses the **[Fixed-Size Window with Frequency Counter](patterns/fixed_window_counter.md)** pattern — see the "Fixed-Size Sum Window" variant.
+
 ## 📌 Summary
 
 - ✅ Use a sliding window to avoid recomputing sums.

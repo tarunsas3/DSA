@@ -81,6 +81,11 @@ class Solution:
 | 🕒 Time     | O(n)   |
 | 🗃️ Space    | O(n)   |
 
+
+## 🔗 Pattern Reference
+
+> This problem uses the **[Tree BFS (Level-Order Traversal)](patterns/tree_bfs.md)** pattern — see the shared template.
+
 ## 📌 Summary
 
 - ✅ Straightforward BFS pattern
