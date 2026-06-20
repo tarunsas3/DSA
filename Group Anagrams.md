@@ -54,7 +54,7 @@ class Solution:
                 count[ord(char) - ord('a')] += 1
             key = tuple(count)
             groups[key].append(word)
-        return list(groups.values()
+        return list(groups.values())
 ```
 
 ## 📈 Time and Space Complexity

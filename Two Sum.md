@@ -54,6 +54,7 @@ class Solution:
             if comp in seen:
                 return [seen[comp], i]
             seen[v] = i
+        return []
 ```
 
 ## 📈 Time and Space Complexity

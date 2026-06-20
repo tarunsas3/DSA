@@ -77,6 +77,8 @@ class Solution:
             inorder(node.right)
 
         inorder(root)
+        if self.result is None:
+            raise ValueError(f"k={k} is out of range for this BST")
         return self.result
 ```
 

@@ -73,12 +73,18 @@ class MinStack:
             self.head = newNode
 
     def pop(self) -> None:
+        if not self.head:
+            return
         self.head = self.head.next
 
     def top(self) -> int:
+        if not self.head:
+            return -1
         return self.head.val
 
     def getMin(self) -> int:
+        if not self.head:
+            return -1
         return self.head.min_val
 ```
 

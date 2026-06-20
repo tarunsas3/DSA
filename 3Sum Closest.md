@@ -51,6 +51,8 @@ Explanation: The closest sum is 2 (-1 + 2 + 1).
 class Solution:
     def threeSumClosest(self, nums: List[int], target: int) -> int:
         nums.sort()
+        if len(nums) < 3:
+            return sum(nums)
         closest_sum = float('inf')
 
         for i in range(len(nums) - 2):
