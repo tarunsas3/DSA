@@ -88,6 +88,10 @@ class Solution:
 - m = rows
 - n = cols
 
+## 🔗 Pattern Reference
+
+> This problem uses the **[Grid Traversal (BFS/DFS)](patterns/grid_traversal.md)** pattern — see the shared DFS with visited set template.
+
 ## 📌 Summary
 
 - 🔁 Reverse the simulation: flow from the oceans, not to them.

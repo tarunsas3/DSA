@@ -71,6 +71,10 @@ class Solution:
 
 k = size of character set (bounded by 26 for lowercase or 128 for ASCII)
 
+## 🔗 Pattern Reference
+
+> This problem uses the **[Sliding Window (Variable Size)](patterns/sliding_window.md)** pattern — see the shared template for expand/shrink window problems.
+
 ## 📌 Summary
 
 - ✅ Efficient solution using sliding window + set

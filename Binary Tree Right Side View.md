@@ -103,6 +103,11 @@ class Solution:
 
 n = number of nodes
 
+
+## 🔗 Pattern Reference
+
+> This problem uses the **[Tree BFS (Level-Order Traversal)](patterns/tree_bfs.md)** pattern — see the "Right Side View" variant.
+
 ## 📌 Summary
 
 - ✅ Either BFS (level-by-level) or DFS (right-first) works well

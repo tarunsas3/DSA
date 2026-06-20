@@ -90,6 +90,11 @@ class Solution:
 | 🗃️ Space    | O(n)   |
 
 
+
+## 🔗 Pattern Reference
+
+> This problem uses the **[Tree DFS Height](patterns/tree_dfs_height.md)** and **[Tree BFS](patterns/tree_bfs.md)** patterns.
+
 ## 📌 Summary
 
 - ✅ Core binary tree recursion problem

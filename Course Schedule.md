@@ -88,6 +88,11 @@ class Solution:
 - N = courses
 - E = prerequisites
 
+
+## 🔗 Pattern Reference
+
+> This problem uses the **[Topological Sort](patterns/topological_sort.md)** pattern — see the DFS cycle detection template.
+
 ## 📌 Summary
 
 - 🔁 Topological sort helps validate if course scheduling is possible.

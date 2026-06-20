@@ -77,6 +77,11 @@ class Solution:
 | 🕒 Time     | O(n)   |
 | 🗃️ Space    | O(k)   |
 
+
+## 🔗 Pattern Reference
+
+> This problem uses the **[Sliding Window (Variable Size)](patterns/sliding_window.md)** pattern — see the "At Most K Distinct Characters" variant.
+
 ## 📌 Summary
 
 - ✅ Sliding window keeps track of valid substrings dynamically.

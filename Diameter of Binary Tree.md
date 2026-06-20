@@ -81,6 +81,11 @@ class Solution:
 
 - h = height of the tree (DFS recursion depth)
 
+
+## 🔗 Pattern Reference
+
+> This problem uses the **[Tree DFS Height](patterns/tree_dfs_height.md)** pattern — see the "Diameter" variant.
+
 ## 📌 Summary
 
 - ✅ Compute the diameter via depths from left and right subtrees

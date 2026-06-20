@@ -1,5 +1,7 @@
 ![banner](https://github.com/tarunsas3/DSA/blob/main/DSA%20Banner.png?raw=true)
 <h4 align="center"><em>A structured documentation of DSA prep — problem-wise, pattern-wise, with clean code and deep intuition.</em></h4>
+
+<h4 align="center"><a href="patterns/README.md">📂 Shared Patterns & Utilities</a></h4>
 </br>
 <div align="center">
   <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge&logo=checkmarx" />

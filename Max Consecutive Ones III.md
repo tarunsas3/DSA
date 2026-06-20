@@ -70,6 +70,11 @@ class Solution:
 | 🕒 Time     | O(n)   |
 | 🗃️ Space    | O(1)   |
 
+
+## 🔗 Pattern Reference
+
+> This problem uses the **[Sliding Window (Variable Size)](patterns/sliding_window.md)** pattern — expand/shrink with a constraint counter.
+
 ## 📌 Summary
 
 - ✅ Expand–shrink sliding window keeps window valid at all times.

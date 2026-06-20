@@ -77,6 +77,11 @@ class Solution:
 - n = number of nodes
 - h = height of tree (due to recursion)
 
+
+## 🔗 Pattern Reference
+
+> This problem uses the **[Tree DFS Height](patterns/tree_dfs_height.md)** pattern — see the "Balanced Check" variant.
+
 ## 📌 Summary
 
 - ✅ Clean and efficient DFS solution
